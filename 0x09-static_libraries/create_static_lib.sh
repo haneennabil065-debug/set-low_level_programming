@@ -1,3 +1,3 @@
 #!/bin/bash
-gcc -c *.c || exit 1
+gcc -c *.c
 ar rcs liball.a *.o
